@@ -15,6 +15,7 @@ Entry-Level Software Engineer (B.Tech in Computer Science, 2025) with hands-on e
 ### Featured Projects
 - **[Smart Parking System](https://github.com/Souvik2818/smart-parking-system)** — Full-stack parking platform with availability, booking, check-in/out, and payment estimate modules; dynamic slot allocation for cars and bikes (EV & non-EV); Spring Boot REST APIs; JSP/jQuery/AJAX UI; and PostgreSQL persistence.
 - **[Personal Finance Tracker](https://github.com/Souvik2818/personal-finance-tracker)** — Web application built with Java, Servlets, JSP, HTML, CSS, JavaScript, and PostgreSQL supporting full transaction CRUD, expense categorization, monthly spending analysis, balance calculation, and financial summaries.
+- - **[Stock Accounting — Manual Testing (Jira)](https://github.com/Souvik2818/stock-accounting-manual-testing-jira)** — Manual testing suite featuring 5 epics, 18 executed user stories, and 7 Jira bug reports covering functional, regression, smoke, and sanity testing.
 
 ---
 
